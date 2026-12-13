@@ -33,6 +33,10 @@
         font-size: 1.15rem;
         margin: 32px 0 8px;
       }
+      h3 {
+        font-size: 1rem;
+        margin: 20px 0 4px;
+      }
       p,
       li {
         color: var(--muted);
@@ -67,7 +71,7 @@
     <main>
       <p class="meta">Konselit Studio — FF BASE</p>
       <h1>Privacy Policy</h1>
-      <p>Last updated: October 2, 2026</p>
+      <p>Last updated: December 13, 2026</p>
       <div class="lang">
         <a href="#en">English</a>
         <a href="#tr">Türkçe</a>
@@ -86,19 +90,24 @@
 
         <h2>1. What the app does</h2>
         <p>
-          FF BASE is a Free Fire companion app: character/weapon/pet catalog, loadout and compare
-          tools, and a news / video / event feed. The mobile app does not require an account.
+          FF BASE is an unofficial Free Fire companion app: character/weapon/pet catalog, loadout,
+          compare and sensitivity tools, redeem codes, and a news / video / event feed. The mobile
+          app does not require an account.
         </p>
 
         <h2>2. Information stored on your device</h2>
         <p>These items stay on your phone or tablet unless you delete the app or clear app data:</p>
         <ul>
           <li>Favorites, saved packages/loadouts, and saved news</li>
-          <li>Theme preference (dark/light)</li>
+          <li>Theme, language, notification and usage statistics preferences</li>
+          <li>Saved sensitivity settings and your own redeem code votes</li>
           <li>Which feed stories you have already seen</li>
-          <li>Cached feed and article text so the app can work offline</li>
+          <li>Cached feed, code and article text so the app can work offline</li>
         </ul>
-        <p>We do not receive a copy of this local data as a user profile.</p>
+        <p>
+          We do not receive a copy of this local data as a user profile. If device backup is turned
+          on in your Android settings, Google may include app data in your own backup.
+        </p>
 
         <h2>3. Information processed online</h2>
         <p>
@@ -109,6 +118,47 @@
         <p>
           Opening a story may load publisher pages or images from third-party sites. Playing a video
           may use a YouTube embed (Google). Those services process data under their own policies.
+        </p>
+        <p>
+          As with any internet service, our servers receive your IP address when the app connects to
+          them.
+        </p>
+
+        <h3>Usage statistics (optional, off by default)</h3>
+        <p>
+          Nothing is collected here unless you turn on usage statistics in Profile. If you do, the
+          app sends events such as the screens, tools and catalog items you open, favorites and
+          saved combos, copied redeem codes, and ads shown (format, ad source and estimated
+          revenue), together with the app version, platform, time, a random ID created on your
+          device and a random session ID. We do not attach your name or email. The events go to:
+        </p>
+        <ul>
+          <li>our own statistics service, hosted on Supabase</li>
+          <li>
+            <strong>Google Firebase Analytics</strong>, which may also process an app instance ID,
+            device information, the Advertising ID where permitted, and approximate location under
+            Google’s policies
+          </li>
+        </ul>
+        <p>
+          You can turn this off in Profile at any time. The app then stops sending events and
+          deletes the random ID used by our statistics service from your device.
+        </p>
+
+        <h3>Notifications (optional, off by default)</h3>
+        <p>
+          If you turn on notifications, we store a push token for your device, its platform and your
+          app language so we can send news about redeem codes and events. Messages are delivered
+          through Expo’s push service and Google Firebase Cloud Messaging. If you turn notifications
+          off in the app, we mark the token as disabled and stop sending to it.
+        </p>
+
+        <h3>Redeem code votes</h3>
+        <p>
+          If you vote on whether a code worked, we store your vote with a random ID created on your
+          device for voting and a hashed form of your IP address. These are used only to count each
+          device once and to prevent abuse. The voting ID is separate from the one used for usage
+          statistics. Taking your vote back deletes it from our server.
         </p>
 
         <h2>4. Advertising</h2>
@@ -169,6 +219,9 @@
         <ul>
           <li>operate and improve FF BASE</li>
           <li>deliver feed and catalog content</li>
+          <li>send the notifications you asked for</li>
+          <li>count redeem code votes and prevent abuse</li>
+          <li>understand which features are used, if you turned usage statistics on</li>
           <li>show ads and support mediation</li>
           <li>diagnose technical issues and maintain security</li>
           <li>respond to privacy or support requests</li>
@@ -177,8 +230,9 @@
         <h2>7. Sharing and sale</h2>
         <p>
           We do not sell your personal information as a consumer profile. We use service providers
-          to help run FF BASE, including hosting (Supabase), video embeds (YouTube/Google), and the
-          advertising partners listed above. Advertising partners may collect or receive information
+          to help run FF BASE, including hosting (Supabase), optional statistics and notifications
+          (Google Firebase, Expo), video embeds (YouTube/Google), and the advertising partners
+          listed above. Advertising partners may collect or receive information
           independently under their own terms.
         </p>
 
@@ -187,6 +241,11 @@
           Local data remains until you remove it in the app or uninstall the app. Published feed
           content is stored on our backend for the public feed. Advertising partners retain data
           according to their own retention policies.
+        </p>
+        <p>
+          We keep usage statistics, push tokens and votes for as long as they are needed for the
+          purposes above. Because they are not linked to your name or an account, we may need
+          details from your device to find them if you ask us to delete them.
         </p>
 
         <h2>9. Security</h2>
@@ -242,7 +301,7 @@
 
       <section id="tr">
         <h1>Gizlilik Politikası</h1>
-        <p>Son güncelleme: 2 Ekim 2026</p>
+        <p>Son güncelleme: 13 Aralık 2026</p>
         <p>
           Bu politika, <strong>Konselit Studio</strong>’nun <strong>FF BASE</strong> mobil
           uygulamasında (<code>com.konselit.ffbase</code>) bilgiyi nasıl işlediğini açıklar. Bu metin
@@ -251,8 +310,9 @@
 
         <h2>1. Uygulama ne yapar</h2>
         <p>
-          FF BASE bir Free Fire yardımcı uygulamasıdır: katalog, loadout / compare araçları ve
-          haber / video / etkinlik akışı. Mobil uygulamada hesap açılmaz.
+          FF BASE resmi olmayan bir Free Fire yardımcı uygulamasıdır: katalog, dizilim,
+          karşılaştırma ve hassasiyet araçları, ödül kodları ve haber / video / etkinlik akışı.
+          Mobil uygulamada hesap açılmaz.
         </p>
 
         <h2>2. Cihazınızda tutulan bilgiler</h2>
@@ -262,16 +322,65 @@
         </p>
         <ul>
           <li>Favoriler, kayıtlı paketler/loadout’lar ve kaydedilen haberler</li>
-          <li>Tema tercihi</li>
+          <li>Tema, dil, bildirim ve kullanım istatistiği tercihleri</li>
+          <li>Kayıtlı hassasiyet ayarları ve ödül kodlarına verdiğiniz oylar</li>
           <li>Görülen feed kayıtları</li>
-          <li>Çevrimdışı kullanım için feed ve makale önbelleği</li>
+          <li>Çevrimdışı kullanım için feed, kod ve makale önbelleği</li>
         </ul>
+        <p>
+          Android ayarlarınızda cihaz yedekleme açıksa Google, uygulama verisini kendi yedeğinize
+          ekleyebilir.
+        </p>
 
         <h2>3. Çevrimiçi işlenen bilgiler</h2>
         <p>
           Güncel haber, etkinlik ve videolar için uygulama, Supabase üzerindeki yayınlanmış
           içeriği public (anon) anahtarla okuyabilir; ad, e-posta veya hesap göndermez. Video ve
           harici sayfalar YouTube / yayıncı siteleri üzerinden yüklenebilir.
+        </p>
+        <p>
+          Her internet hizmetinde olduğu gibi, uygulama sunucularımıza bağlandığında IP adresiniz
+          bize ulaşır.
+        </p>
+
+        <h3>Kullanım istatistikleri (isteğe bağlı, varsayılan olarak kapalı)</h3>
+        <p>
+          Profil ekranından kullanım istatistiklerini açmadığınız sürece bu kapsamda hiçbir şey
+          toplanmaz. Açarsanız uygulama; açtığınız ekranlar, araçlar ve katalog öğeleri, favoriler
+          ve kaydedilen kombolar, kopyalanan ödül kodları ve gösterilen reklamlar (biçim, reklam
+          kaynağı ve tahmini gelir) gibi olayları, uygulama sürümü, platform, zaman, cihazınızda
+          oluşturulan rastgele bir kimlik ve rastgele bir oturum kimliğiyle birlikte gönderir.
+          Adınızı veya e-postanızı eklemeyiz. Olaylar şuralara gider:
+        </p>
+        <ul>
+          <li>Supabase üzerinde barındırılan kendi istatistik hizmetimiz</li>
+          <li>
+            <strong>Google Firebase Analytics</strong>; Google’ın politikaları kapsamında uygulama
+            örneği kimliğini, cihaz bilgilerini, izin verilen yerlerde reklam kimliğini ve yaklaşık
+            konumu da işleyebilir
+          </li>
+        </ul>
+        <p>
+          Bunu Profil ekranından istediğiniz zaman kapatabilirsiniz. Uygulama olay göndermeyi
+          bırakır ve kendi istatistik hizmetimizin kullandığı rastgele kimliği cihazınızdan siler.
+        </p>
+
+        <h3>Bildirimler (isteğe bağlı, varsayılan olarak kapalı)</h3>
+        <p>
+          Bildirimleri açarsanız, ödül kodları ve etkinliklerle ilgili haber gönderebilmek için
+          cihazınıza ait bildirim anahtarını (push token), platformunu ve uygulama dilinizi
+          saklarız. Bildirimler Expo’nun bildirim hizmeti ve Google Firebase Cloud Messaging
+          üzerinden iletilir. Uygulamadan bildirimleri kapatırsanız anahtarı devre dışı olarak
+          işaretler ve ona gönderim yapmayı bırakırız.
+        </p>
+
+        <h3>Ödül kodu oyları</h3>
+        <p>
+          Bir kodun çalışıp çalışmadığını oylarsanız oyunuzu, oylama için cihazınızda oluşturulan
+          rastgele bir kimlik ve IP adresinizin karma (hash) haliyle birlikte saklarız. Bunlar
+          yalnızca her cihazı bir kez saymak ve kötüye kullanımı önlemek içindir. Oylama kimliği,
+          kullanım istatistiklerindeki kimlikten ayrıdır. Oyunuzu geri aldığınızda sunucumuzdan
+          silinir.
         </p>
 
         <h2>4. Reklamlar</h2>
@@ -304,6 +413,9 @@
         <ul>
           <li>FF BASE’i işletmek ve geliştirmek</li>
           <li>Feed ve katalog içeriğini sunmak</li>
+          <li>İstediğiniz bildirimleri göndermek</li>
+          <li>Ödül kodu oylarını saymak ve kötüye kullanımı önlemek</li>
+          <li>Kullanım istatistiklerini açtıysanız hangi özelliklerin kullanıldığını anlamak</li>
           <li>Reklam göstermek ve mediation’ı desteklemek</li>
           <li>Teknik sorunları gidermek ve güvenliği sağlamak</li>
           <li>Gizlilik / destek taleplerine yanıt vermek</li>
@@ -311,14 +423,19 @@
 
         <h2>7. Paylaşım ve satış</h2>
         <p>
-          Kişisel verinizi tüketici profili olarak satmıyoruz. Supabase, YouTube/Google ve yukarıdaki
-          reklam ortakları, ilgili hizmetleri sunmak için kendi koşulları altında veri işleyebilir.
+          Kişisel verinizi tüketici profili olarak satmıyoruz. Supabase, isteğe bağlı istatistik ve
+          bildirimler için Google Firebase ve Expo, YouTube/Google ve yukarıdaki reklam ortakları, ilgili hizmetleri sunmak için kendi koşulları altında veri işleyebilir.
         </p>
 
         <h2>8. Saklama</h2>
         <p>
           Yerel veri, sizin silmenize veya uygulamayı kaldırmanıza kadar durur. Reklam ortakları
           kendi saklama politikalarını uygular.
+        </p>
+        <p>
+          Kullanım istatistiklerini, bildirim anahtarlarını ve oyları yukarıdaki amaçlar için
+          gerekli olduğu sürece saklarız. Bunlar adınıza veya bir hesaba bağlı olmadığından,
+          silinmesini isterseniz bulabilmek için cihazınızdan bazı bilgilere ihtiyaç duyabiliriz.
         </p>
 
         <h2>9. Güvenlik</h2>
